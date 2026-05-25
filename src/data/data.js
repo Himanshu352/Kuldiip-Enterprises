@@ -268,8 +268,7 @@ export const contactInfo = {
   // Phone numbers temporarily hidden — uncomment the line below and delete the empty array to restore.
   // phones: ["+91 96107 30213", "+91 91169 99564", "+91 81233 89649"],
   phones: [],
-  // email: "sourabh.dogger@gmail.com",
-   email: "himanshusharmars129@gmail.com",
+  email: "sourabh.dogger@gmail.com",
   // Two office addresses
   addresses: [
     {
