@@ -5,8 +5,8 @@ import { Fade, PageHeader, SectionLabel, SectionTitle, SmartImage } from "../uti
 // === Leadership team photos ===
 import founderPhoto      from "../assets/team/founder.jpg";
 import directorPhoto     from "../assets/team/director.jpg";
-import managerPhoto      from "../assets/team/manager.jpg";
-import teamManagerPhoto  from "../assets/team/team-manager.jpg";
+// import managerPhoto      from "../assets/team/manager.jpg";
+// import teamManagerPhoto  from "../assets/team/team-manager.jpg";
 
 // ════════════════════════════════════════════════════════════════
 // LEADERSHIP TEAM — Edit names / roles / bios / messages here
@@ -27,7 +27,7 @@ const TEAM_MEMBERS = [
     bio: "Driving the vision of Kuldiip Enterprises — building trusted global trade relationships from India.",
     message: "As General Manager, my work is about keeping every promise we make to our clients. From the first enquiry to final delivery, my team and I track every detail — coordinating with sourcing partners, logistics teams, and buyers across continents to make sure shipments move on time and to specification. Trade is a relationship business, and I take pride in making sure our clients always feel taken care of.",
   },
-  {
+  /* {
     photo: managerPhoto,
     name: "Ppramod Patil",
     role: "Relationship & Purchase Manager",
@@ -40,7 +40,7 @@ const TEAM_MEMBERS = [
     role: "Relationship & Team Manager",
     bio: "Building strong client relationships and leading our on-ground team to deliver every order with care.",
     message: "I believe a good trading company is only as strong as the people behind it — and the trust those people earn from their clients. My focus is on two things: keeping our clients heard and our team moving in the same direction. I follow every order personally, from the first call through to the day the goods reach the buyer. When something needs attention, I want our clients to know there is always someone on the other side of the line ready to help.",
-  },
+  },*/
 ];
 
 /* ═══════════════════════════════════════════════════════════
